@@ -450,7 +450,7 @@ footer p{
 <!-- TOP BAR -->
 <div class="topbar">
     <div>✂️ Monday - Saturday | 10:00 AM - 6:00 PM</div>
-    <div class="clock" id="clock"><span id="currentTime"></span></div>
+    <div class="clock" id="clock"><span id="function updateClock() {     const clock = document.getElementById("currentTime");      if (!clock) return;      const now = new Date();      const time = now.toLocaleTimeString("en-IN", {         timeZone: "Asia/Kolkata",         hour: "2-digit",         minute: "2-digit",         second: "2-digit",         hour12: true     });      clock.textContent = time; }  updateClock(); setInterval(updateClock, 1000);"></span></div>
 </div>
 
 <!-- HEADER -->
