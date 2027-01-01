@@ -1,20 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Jaykishor Hair Cutting Salon | Dhanouli, Baheri</title>
 
-<meta name="description" content="Jaykishor Hair Cutting Salon - Hair Cut, Beard, Shaving, Hair Color, Facial and Hair Spa at Dhanouli, Baheri, Darbhanga.">
+<meta name="description" content="Jaykishor Hair Cutting Salon, Dhanouli, Baheri, Darbhanga, Bihar. Hair Cut, Beard, Shaving, Hair Color, Facial and Hair Spa.">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <style>
+
+/* =========================
+   BASIC RESET
+========================= */
 
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
 }
 
 html{
@@ -22,1214 +30,1556 @@ html{
 }
 
 body{
+    font-family:Arial, Helvetica, sans-serif;
     background:#faf7f2;
-    color:#29231f;
+    color:#211b18;
+    line-height:1.6;
+
+    /* PAGE REFRESH ANIMATION */
+    animation:pageLoad .65s ease-out;
 }
 
-/* TOP BAR */
+@keyframes pageLoad{
+
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+/* =========================
+   TOP BAR
+========================= */
 
 .topbar{
     background:#211b18;
     color:#fff;
-    padding:10px 5%;
+
+    padding:9px 6%;
+
     display:flex;
     justify-content:space-between;
     align-items:center;
+
     font-size:14px;
 }
 
 .clock{
+    color:#e8bd87;
     font-weight:bold;
-    letter-spacing:1px;
 }
 
-/* HEADER */
+
+/* =========================
+   HEADER
+========================= */
 
 header{
-    background:#fff;
-    padding:18px 5%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
     position:sticky;
     top:0;
     z-index:1000;
-    box-shadow:0 2px 15px rgba(0,0,0,.08);
+
+    background:rgba(255,255,255,.97);
+
+    border-bottom:1px solid #eee;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+
+    padding:16px 6%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
 .logo{
-    font-size:23px;
-    font-weight:bold;
+    font-size:22px;
+    font-weight:800;
     color:#211b18;
+}
+
+.logo i{
+    color:#b27a3c;
+    margin-right:5px;
 }
 
 .logo span{
     color:#b27a3c;
 }
 
-nav a{
-    text-decoration:none;
-    color:#29231f;
-    margin-left:25px;
-    font-weight:600;
+.nav-links{
+    display:flex;
+    gap:28px;
+    list-style:none;
 }
 
-nav a:hover{
+.nav-links a{
+    font-weight:600;
+    font-size:15px;
+
+    transition:.2s;
+}
+
+.nav-links a:hover{
     color:#b27a3c;
 }
 
-/* HERO */
+
+/* =========================
+   HERO
+========================= */
 
 .hero{
-    min-height:620px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:80px 20px;
-    background:
-    linear-gradient(rgba(35,28,24,.78),rgba(35,28,24,.78)),
-    linear-gradient(135deg,#b27a3c,#e4c19b);
-    color:white;
-}
+    max-width:1200px;
+    margin:auto;
 
-.hero-content{
-    max-width:850px;
+    padding:90px 6% 70px;
+
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+
+    gap:50px;
+
+    align-items:center;
 }
 
 .badge{
-    display:inline-block;
-    background:rgba(255,255,255,.15);
-    border:1px solid rgba(255,255,255,.4);
-    padding:8px 18px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    background:#f3e3d0;
+
+    color:#8a5a2b;
+
+    padding:8px 15px;
+
     border-radius:30px;
+
+    font-size:14px;
+    font-weight:bold;
+
     margin-bottom:20px;
 }
 
+.badge i{
+    color:#b27a3c;
+}
+
 .hero h1{
-    font-size:58px;
-    margin-bottom:15px;
+    font-size:clamp(42px,6vw,70px);
+
+    line-height:1.05;
+
+    margin-bottom:22px;
 }
 
 .hero h1 span{
-    color:#e8bd87;
+    color:#b27a3c;
+    display:block;
 }
 
 .hero p{
-    font-size:20px;
-    line-height:1.6;
+    font-size:18px;
+
+    color:#6b625d;
+
+    max-width:600px;
+
     margin-bottom:30px;
 }
 
 .buttons{
     display:flex;
-    justify-content:center;
-    gap:15px;
+    gap:14px;
     flex-wrap:wrap;
 }
 
 .btn{
-    padding:14px 25px;
-    border-radius:30px;
-    text-decoration:none;
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:9px;
+
+    padding:14px 22px;
+
+    border-radius:10px;
+
     font-weight:bold;
+
+    transition:.25s;
+
     border:none;
+
     cursor:pointer;
-    font-size:16px;
+
+    font-size:15px;
 }
 
 .btn-primary{
-    background:#d49a59;
+    background:#211b18;
     color:white;
 }
 
 .btn-primary:hover{
-    background:#b77b3d;
+    background:#b27a3c;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(178,122,60,.25);
 }
 
 .btn-light{
     background:white;
-    color:#211b18;
+
+    border:1px solid #ddd;
 }
 
-/* INFO */
+.btn-light:hover{
+    border-color:#b27a3c;
 
-.info{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    background:white;
-    margin:0 auto;
-    max-width:1100px;
-    transform:translateY(-45px);
-    box-shadow:0 10px 30px rgba(0,0,0,.12);
-    border-radius:15px;
-    overflow:hidden;
-}
-
-.info-box{
-    padding:25px;
-    text-align:center;
-    border-right:1px solid #eee;
-}
-
-.info-box:last-child{
-    border-right:none;
-}
-
-.info-box h3{
-    margin-bottom:8px;
     color:#b27a3c;
+
+    transform:translateY(-2px);
 }
 
-/* SECTION */
 
-section{
-    padding:80px 5%;
+/* =========================
+   HERO CARD
+========================= */
+
+.hero-card{
+    background:#211b18;
+
+    color:white;
+
+    padding:45px 35px;
+
+    border-radius:25px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+}
+
+.hero-card h3{
+    font-size:28px;
+
+    margin-bottom:18px;
+}
+
+.hero-card p{
+    color:#ddd;
+
+    margin-bottom:20px;
+}
+
+.info-list{
+    display:grid;
+    gap:15px;
+}
+
+.info-item{
+    padding:14px;
+
+    background:rgba(255,255,255,.07);
+
+    border-radius:12px;
+
+    display:flex;
+
+    gap:13px;
+
+    align-items:flex-start;
+}
+
+.info-item i{
+    color:#e8bd87;
+
+    font-size:20px;
+
+    margin-top:3px;
+}
+
+.info-item strong{
+    display:block;
+
+    color:#e8bd87;
+}
+
+
+/* =========================
+   INFO CARDS
+========================= */
+
+.info-section{
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:20px 6% 70px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+}
+
+.info-card{
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+
+    transition:.25s;
+}
+
+.info-card:hover{
+    transform:translateY(-4px);
+
+    box-shadow:0 14px 30px rgba(0,0,0,.09);
+}
+
+.info-card .icon{
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    background:#f3e3d0;
+
+    color:#b27a3c;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:23px;
+
+    margin-bottom:15px;
+}
+
+.info-card h3{
+    margin-bottom:5px;
+}
+
+.info-card p{
+    color:#756d68;
+}
+
+
+/* =========================
+   GENERAL SECTION
+========================= */
+
+.section{
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:80px 6%;
 }
 
 .section-title{
     text-align:center;
+
     margin-bottom:45px;
 }
 
 .section-title h2{
     font-size:38px;
+
     margin-bottom:10px;
 }
 
 .section-title p{
-    color:#777;
+    color:#756d68;
 }
 
-/* SERVICES */
+
+/* =========================
+   SERVICES
+========================= */
 
 .services{
-    max-width:1100px;
-    margin:auto;
     display:grid;
+
     grid-template-columns:repeat(3,1fr);
+
     gap:22px;
 }
 
-.service{
+.service-card{
     background:white;
-    padding:30px 20px;
-    border-radius:15px;
+
+    padding:30px 25px;
+
+    border-radius:18px;
+
     text-align:center;
-    box-shadow:0 5px 20px rgba(0,0,0,.07);
-    transition:.3s;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+
+    transition:.25s;
 }
 
-.service:hover{
+.service-card:hover{
     transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
 }
 
 .service-icon{
-    font-size:42px;
-    margin-bottom:15px;
+    width:65px;
+    height:65px;
+
+    margin:0 auto 18px;
+
+    border-radius:50%;
+
+    background:#f3e3d0;
+
+    color:#b27a3c;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:27px;
 }
 
-.service h3{
+.service-card h3{
     margin-bottom:8px;
 }
 
-.service p{
-    color:#777;
+.service-card p{
+    color:#756d68;
 }
 
-/* ABOUT */
+
+/* =========================
+   ABOUT
+========================= */
 
 .about{
     background:#211b18;
+
     color:white;
+
+    max-width:none;
 }
 
-.about-content{
-    max-width:1000px;
+.about-inner{
+    max-width:1200px;
+
     margin:auto;
-    text-align:center;
-}
 
-.about-content h2{
-    font-size:38px;
-    margin-bottom:20px;
-}
+    padding:80px 6%;
 
-.about-content p{
-    color:#ddd;
-    line-height:1.8;
-    font-size:17px;
-}
-
-/* BOOKING */
-
-.booking-section{
-    background:#f1ebe4;
-}
-
-.booking-box{
-    max-width:850px;
-    margin:auto;
-    background:white;
-    padding:40px;
-    border-radius:20px;
-    box-shadow:0 10px 30px rgba(0,0,0,.1);
-}
-
-.form-group{
-    margin-bottom:20px;
-}
-
-.form-group label{
-    display:block;
-    margin-bottom:8px;
-    font-weight:bold;
-}
-
-.form-group input,
-.form-group select{
-    width:100%;
-    padding:14px;
-    border:1px solid #ddd;
-    border-radius:10px;
-    font-size:16px;
-    background:white;
-}
-
-.time-slots{
     display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:10px;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
 }
 
-.time-btn{
-    padding:12px;
-    border:1px solid #ddd;
-    background:white;
-    border-radius:8px;
-    cursor:pointer;
+.about h2{
+    font-size:40px;
+
+    margin-bottom:20px;
 }
 
-.time-btn:hover,
-.time-btn.selected{
-    background:#b27a3c;
-    color:white;
-    border-color:#b27a3c;
+.about p{
+    color:#d7d0cb;
+
+    margin-bottom:20px;
 }
 
-.whatsapp-btn{
-    width:100%;
-    padding:16px;
-    background:#25D366;
-    color:white;
-    border:none;
-    border-radius:10px;
-    font-size:17px;
-    font-weight:bold;
-    cursor:pointer;
+.about-points{
+    display:grid;
+
+    gap:12px;
 }
 
-.whatsapp-btn:hover{
-    background:#1ebe5d;
+.about-point{
+    padding:14px 18px;
+
+    background:rgba(255,255,255,.07);
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
 }
 
-.note{
-    margin-top:15px;
-    font-size:13px;
-    color:#777;
-    text-align:center;
+.about-point i{
+    color:#e8bd87;
 }
 
-/* CONTACT */
+
+/* =========================
+   CONTACT
+========================= */
 
 .contact{
-    max-width:1000px;
+    max-width:1200px;
+
     margin:auto;
+
+    padding:80px 6%;
+}
+
+.contact-grid{
     display:grid;
+
     grid-template-columns:repeat(3,1fr);
+
     gap:20px;
 }
 
 .contact-card{
     background:white;
+
     padding:30px;
-    border-radius:15px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+
     text-align:center;
-    box-shadow:0 5px 20px rgba(0,0,0,.07);
+
+    transition:.25s;
+}
+
+.contact-card:hover{
+    transform:translateY(-4px);
+
+    box-shadow:0 14px 30px rgba(0,0,0,.09);
+}
+
+.contact-card .contact-icon{
+    width:65px;
+    height:65px;
+
+    margin:0 auto 15px;
+
+    border-radius:50%;
+
+    background:#f3e3d0;
+
+    color:#b27a3c;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:27px;
 }
 
 .contact-card h3{
-    margin:12px 0;
+    margin:12px 0 8px;
+}
+
+.contact-card p{
+    color:#756d68;
 }
 
 .contact-card a{
     color:#b27a3c;
-    text-decoration:none;
+
     font-weight:bold;
 }
 
-/* FOOTER */
+.whatsapp-link{
+    color:#25D366 !important;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
 
 footer{
-    background:#211b18;
-    color:white;
+    background:#171311;
+
+    color:#aaa;
+
     text-align:center;
-    padding:30px 20px;
+
+    padding:25px 6%;
+
+    font-size:14px;
 }
 
-footer p{
-    margin:7px 0;
-    color:#ccc;
+footer strong{
+    color:#e8bd87;
 }
 
-/* MOBILE */
 
-@media(max-width:768px){
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:850px){
 
     .topbar{
-        flex-direction:column;
-        gap:6px;
-        text-align:center;
+        padding:9px 4%;
+
+        font-size:12px;
     }
 
-    header{
-        padding:15px 20px;
+    .navbar{
+        padding:15px 4%;
     }
 
-    nav{
-        display:none;
+    .nav-links{
+        gap:14px;
+    }
+
+    .nav-links a{
+        font-size:13px;
     }
 
     .hero{
-        min-height:550px;
+        grid-template-columns:1fr;
+
+        padding:65px 5% 50px;
+    }
+
+    .hero-card{
+        padding:30px 25px;
+    }
+
+    .info-section,
+    .services,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-inner{
+        grid-template-columns:1fr;
+
+        padding:60px 5%;
+    }
+
+    .section,
+    .contact{
+        padding:60px 5%;
+    }
+
+    .section-title h2,
+    .about h2{
+        font-size:32px;
+    }
+
+}
+
+
+@media(max-width:550px){
+
+    .topbar{
+        flex-direction:column;
+
+        gap:3px;
+
+        text-align:center;
+    }
+
+    .navbar{
+        flex-direction:column;
+
+        gap:12px;
+    }
+
+    .nav-links{
+        gap:16px;
     }
 
     .hero h1{
-        font-size:40px;
+        font-size:42px;
     }
 
     .hero p{
-        font-size:17px;
+        font-size:16px;
     }
 
-    .info{
-        grid-template-columns:1fr;
-        margin:20px;
-        transform:translateY(-30px);
+    .buttons{
+        flex-direction:column;
     }
 
-    .info-box{
-        border-right:none;
-        border-bottom:1px solid #eee;
+    .btn{
+        width:100%;
     }
 
-    .services{
-        grid-template-columns:1fr 1fr;
-    }
-
-    .contact{
-        grid-template-columns:1fr;
-    }
-
-    .time-slots{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .booking-box{
-        padding:25px 18px;
-    }
-}
-
-@media(max-width:450px){
-
-    .services{
-        grid-template-columns:1fr;
-    }
-
-    .hero h1{
-        font-size:34px;
-    }
-
-    .section-title h2{
-        font-size:30px;
-    }
 }
 
 </style>
+
 </head>
+
 
 <body>
 
-<!-- TOP BAR -->
+
+<!-- =========================
+     TOP BAR
+========================= -->
 
 <div class="topbar">
 
     <div>
-        ✂️ Monday - Saturday | 10:00 AM - 6:00 PM
+
+        <i class="fa-regular fa-clock"></i>
+
+        Monday - Saturday | 10:00 AM - 6:00 PM
+
     </div>
 
+
     <div class="clock" id="clock">
+
         India Time: Loading...
+
     </div>
 
 </div>
 
 
-<!-- HEADER -->
+
+<!-- =========================
+     HEADER
+========================= -->
 
 <header>
 
-    <div class="logo">
-        ✂️ Jaykishor <span>Salon</span>
-    </div>
+<nav class="navbar">
 
-    <nav>
 
-        <a href="#home">Home</a>
+    <a href="#" class="logo">
 
-        <a href="#services">Services</a>
+        <i class="fa-solid fa-scissors"></i>
 
-        <a href="#booking">Booking</a>
+        Jaykishor <span>Salon</span>
 
-        <a href="#contact">Contact</a>
+    </a>
 
-    </nav>
+
+    <ul class="nav-links">
+
+        <li>
+            <a href="#home">Home</a>
+        </li>
+
+        <li>
+            <a href="#services">Services</a>
+        </li>
+
+        <li>
+            <a href="#about">About</a>
+        </li>
+
+        <li>
+            <a href="#contact">Contact</a>
+        </li>
+
+    </ul>
+
+
+</nav>
 
 </header>
 
 
-<!-- HERO -->
+
+<main>
+
+
+<!-- =========================
+     HERO
+========================= -->
 
 <section class="hero" id="home">
 
-    <div class="hero-content">
+
+    <div>
+
 
         <div class="badge">
-            ✂️ Professional Hair & Grooming
+
+            <i class="fa-solid fa-scissors"></i>
+
+            Professional Hair & Grooming
+
         </div>
 
+
         <h1>
-            Jaykishor <span>Hair Cutting Salon</span>
+
+            Jaykishor
+
+            <span>
+                Hair Cutting Salon
+            </span>
+
         </h1>
 
+
         <p>
-            Hair Cut, Beard, Shaving, Hair Color, Facial
-            aur Hair Spa ke liye aapka apna salon.
+
+            Professional hair cutting and grooming services
+            in Dhanouli, Baheri, Darbhanga, Bihar.
+
         </p>
+
 
         <div class="buttons">
 
-            <a href="#booking" class="btn btn-primary">
-                📅 Book Appointment
+
+            <a href="#contact" class="btn btn-primary">
+
+                <i class="fa-regular fa-calendar-check"></i>
+
+                Book Appointment
+
             </a>
 
+
             <a href="tel:9693407897" class="btn btn-light">
-                📞 Call Now
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call Now
+
             </a>
+
 
         </div>
 
+
     </div>
+
+
+
+    <!-- HERO CARD -->
+
+    <div class="hero-card">
+
+
+        <h3>
+
+            Look Better.<br>
+
+            Feel Better.
+
+        </h3>
+
+
+        <p>
+
+            Clean work, professional service and
+            a comfortable salon experience.
+
+        </p>
+
+
+        <div class="info-list">
+
+
+            <div class="info-item">
+
+                <i class="fa-regular fa-clock"></i>
+
+                <div>
+
+                    <strong>
+                        Opening Hours
+                    </strong>
+
+                    Monday - Saturday
+
+                    <br>
+
+                    10:00 AM - 6:00 PM
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-item">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+
+                    <strong>
+                        Location
+                    </strong>
+
+                    Dhanouli, Baheri, Darbhanga
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-item">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <div>
+
+                    <strong>
+                        Contact
+                    </strong>
+
+                    9693407897
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
 
 </section>
 
 
-<!-- INFO -->
 
-<div class="info">
+<!-- =========================
+     INFORMATION CARDS
+========================= -->
 
-    <div class="info-box">
+<section class="info-section">
 
-        <h3>🕙 Timing</h3>
 
-        <p>10:00 AM - 6:00 PM</p>
+    <div class="info-card">
 
-        <p>Sunday Closed</p>
+
+        <div class="icon">
+
+            <i class="fa-regular fa-clock"></i>
+
+        </div>
+
+
+        <h3>
+            Opening Hours
+        </h3>
+
+
+        <p>
+
+            Monday - Saturday
+
+            <br>
+
+            10:00 AM - 6:00 PM
+
+        </p>
+
 
     </div>
 
 
-    <div class="info-box">
 
-        <h3>📍 Location</h3>
+    <div class="info-card">
 
-        <p>Dhanouli, Baheri</p>
 
-        <p>Darbhanga, Bihar</p>
+        <div class="icon">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+        </div>
+
+
+        <h3>
+            Our Location
+        </h3>
+
+
+        <p>
+
+            Dhanouli, Baheri,
+
+            <br>
+
+            Darbhanga, Bihar
+
+        </p>
+
 
     </div>
 
 
-    <div class="info-box">
 
-        <h3>📞 Contact</h3>
+    <div class="info-card">
 
-        <p>9693407897</p>
 
-        <p>Call / WhatsApp</p>
+        <div class="icon">
+
+            <i class="fa-solid fa-phone"></i>
+
+        </div>
+
+
+        <h3>
+            Call Us
+        </h3>
+
+
+        <p>
+
+            <a href="tel:9693407897">
+
+                9693407897
+
+            </a>
+
+        </p>
+
 
     </div>
 
-</div>
+
+</section>
 
 
-<!-- SERVICES -->
 
-<section id="services">
+<!-- =========================
+     SERVICES
+========================= -->
+
+<section class="section" id="services">
+
 
     <div class="section-title">
 
-        <h2>Our Services</h2>
+
+        <h2>
+            Our Services
+        </h2>
+
 
         <p>
-            Choose your preferred salon service
+
+            Professional grooming services
+            for your perfect look
+
         </p>
 
+
     </div>
+
 
 
     <div class="services">
 
 
-        <div class="service">
+        <div class="service-card">
+
 
             <div class="service-icon">
-                💇
+
+                <i class="fa-solid fa-scissors"></i>
+
             </div>
+
 
             <h3>
                 Hair Cut
             </h3>
 
+
             <p>
-                Stylish & professional haircut
+
+                Stylish and clean haircut
+                according to your look.
+
             </p>
+
 
         </div>
 
 
-        <div class="service">
+
+        <div class="service-card">
+
 
             <div class="service-icon">
-                🧔
+
+                <i class="fa-solid fa-user"></i>
+
             </div>
+
 
             <h3>
                 Beard
             </h3>
 
+
             <p>
-                Beard trimming & styling
+
+                Professional beard trimming
+                and styling.
+
             </p>
+
 
         </div>
 
 
-        <div class="service">
+
+        <div class="service-card">
+
 
             <div class="service-icon">
-                🪒
+
+                <i class="fa-solid fa-razor"></i>
+
             </div>
+
 
             <h3>
                 Shaving
             </h3>
 
+
             <p>
-                Clean & comfortable shaving
+
+                Clean and comfortable
+                traditional shaving.
+
             </p>
+
 
         </div>
 
 
-        <div class="service">
+
+        <div class="service-card">
+
 
             <div class="service-icon">
-                🎨
+
+                <i class="fa-solid fa-palette"></i>
+
             </div>
+
 
             <h3>
                 Hair Color
             </h3>
 
+
             <p>
-                Hair coloring & styling
+
+                Fresh and stylish hair
+                color services.
+
             </p>
+
 
         </div>
 
 
-        <div class="service">
+
+        <div class="service-card">
+
 
             <div class="service-icon">
-                ✨
+
+                <i class="fa-solid fa-spa"></i>
+
             </div>
+
 
             <h3>
                 Facial
             </h3>
 
+
             <p>
-                Face care & grooming
+
+                Grooming and facial care
+                for a fresh look.
+
             </p>
+
 
         </div>
 
 
-        <div class="service">
+
+        <div class="service-card">
+
 
             <div class="service-icon">
-                💆
+
+                <i class="fa-solid fa-hand-sparkles"></i>
+
             </div>
+
 
             <h3>
                 Hair Spa
             </h3>
 
+
             <p>
-                Relaxing hair spa treatment
+
+                Relaxing hair spa for
+                better hair care.
+
             </p>
 
+
         </div>
 
 
     </div>
+
 
 </section>
 
 
-<!-- ABOUT -->
 
-<section class="about">
+<!-- =========================
+     ABOUT
+========================= -->
 
-    <div class="about-content">
-
-        <h2>
-            Welcome to Jaykishor Salon
-        </h2>
-
-        <p>
-            Jaykishor Hair Cutting Salon mein aapko
-            haircut, beard, shaving, hair color, facial
-            aur hair spa ki services milti hain.
-            Apni convenience ke according pehle se
-            appointment book karein aur salon visit karein.
-        </p>
-
-    </div>
-
-</section>
+<section class="about" id="about">
 
 
-<!-- BOOKING -->
-
-<section class="booking-section" id="booking">
-
-    <div class="section-title">
-
-        <h2>
-            Book Your Appointment
-        </h2>
-
-        <p>
-            Date aur time select karke WhatsApp par booking karein
-        </p>
-
-    </div>
+    <div class="about-inner">
 
 
-    <div class="booking-box">
+        <div>
 
 
-        <div class="form-group">
+            <h2>
 
-            <label for="service">
-                Select Service
-            </label>
+                Your Local
+                Grooming Destination
 
-            <select id="service">
+            </h2>
 
-                <option value="">
-                    -- Select Service --
-                </option>
 
-                <option value="Hair Cut">
-                    Hair Cut
-                </option>
+            <p>
 
-                <option value="Beard">
-                    Beard
-                </option>
+                Jaykishor Hair Cutting Salon provides
+                professional hair and grooming services
+                for customers in Dhanouli, Baheri and nearby areas.
 
-                <option value="Shaving">
-                    Shaving
-                </option>
+            </p>
 
-                <option value="Hair Color">
-                    Hair Color
-                </option>
 
-                <option value="Facial">
-                    Facial
-                </option>
+            <p>
 
-                <option value="Hair Spa">
-                    Hair Spa
-                </option>
+                Our focus is simple — clean work,
+                good service and a comfortable experience.
 
-            </select>
+            </p>
+
 
         </div>
 
 
-        <div class="form-group">
 
-            <label for="date">
-                Select Date
-            </label>
-
-            <input
-                type="date"
-                id="date"
-            >
-
-        </div>
+        <div class="about-points">
 
 
-        <div class="form-group">
+            <div class="about-point">
 
-            <label>
-                Select Time
-            </label>
+                <i class="fa-solid fa-circle-check"></i>
 
-            <div class="time-slots">
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="10:00 AM">
-                    10:00 AM
-                </button>
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="11:00 AM">
-                    11:00 AM
-                </button>
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="12:00 PM">
-                    12:00 PM
-                </button>
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="1:00 PM">
-                    1:00 PM
-                </button>
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="2:00 PM">
-                    2:00 PM
-                </button>
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="3:00 PM">
-                    3:00 PM
-                </button>
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="4:00 PM">
-                    4:00 PM
-                </button>
-
-
-                <button type="button"
-                    class="time-btn"
-                    data-time="5:00 PM">
-                    5:00 PM
-                </button>
-
+                Professional Hair Cutting
 
             </div>
 
-        </div>
+
+            <div class="about-point">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Beard & Shaving
+
+            </div>
 
 
-        <div class="form-group">
+            <div class="about-point">
 
-            <label for="name">
-                Your Name
-            </label>
+                <i class="fa-solid fa-circle-check"></i>
 
-            <input
-                type="text"
-                id="name"
-                placeholder="Enter your name"
-            >
+                Hair Color & Hair Spa
 
-        </div>
+            </div>
 
 
-        <div class="form-group">
+            <div class="about-point">
 
-            <label for="mobile">
-                Mobile Number
-            </label>
+                <i class="fa-solid fa-circle-check"></i>
 
-            <input
-                type="tel"
-                id="mobile"
-                maxlength="10"
-                placeholder="Enter 10 digit mobile number"
-            >
+                Convenient Location
 
-        </div>
+            </div>
 
 
-        <button
-            class="whatsapp-btn"
-            onclick="bookOnWhatsApp()"
-        >
-            💬 Book Appointment on WhatsApp
-        </button>
-
-
-        <div class="note">
-            WhatsApp open hoga aur booking details automatically message mein aa jayengi.
         </div>
 
 
     </div>
 
+
 </section>
 
 
-<!-- CONTACT -->
 
-<section id="contact">
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="contact" id="contact">
+
 
     <div class="section-title">
+
 
         <h2>
             Contact Us
         </h2>
 
+
         <p>
-            Visit or contact Jaykishor Hair Cutting Salon
+
+            Visit us or contact us
+            for more information.
+
         </p>
+
 
     </div>
 
 
-    <div class="contact">
 
+    <div class="contact-grid">
+
+
+        <!-- PHONE -->
 
         <div class="contact-card">
 
-            <div style="font-size:40px;">
-                📞
+
+            <div class="contact-icon">
+
+                <i class="fa-solid fa-phone"></i>
+
             </div>
+
 
             <h3>
                 Phone
             </h3>
 
-            <a href="tel:9693407897">
-                9693407897
-            </a>
+
+            <p>
+
+                <a href="tel:9693407897">
+
+                    9693407897
+
+                </a>
+
+            </p>
+
 
         </div>
 
 
+
+        <!-- WHATSAPP -->
+
         <div class="contact-card">
 
-            <div style="font-size:40px;">
-                💬
+
+            <div class="contact-icon">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
             </div>
+
 
             <h3>
                 WhatsApp
             </h3>
 
-            <a
-                href="https://wa.me/919693407897"
-                target="_blank"
-            >
-                Chat on WhatsApp
-            </a>
+
+            <p>
+
+                <a
+                    class="whatsapp-link"
+                    href="https://wa.me/919693407897"
+                    target="_blank"
+                >
+
+                    Chat on WhatsApp
+
+                </a>
+
+            </p>
+
 
         </div>
 
 
+
+        <!-- LOCATION -->
+
         <div class="contact-card">
 
-            <div style="font-size:40px;">
-                📍
+
+            <div class="contact-icon">
+
+                <i class="fa-solid fa-location-dot"></i>
+
             </div>
+
 
             <h3>
                 Address
             </h3>
 
+
             <p>
-                Dhanouli, Baheri,<br>
+
+                Dhanouli, Baheri,
+
+                <br>
+
                 Darbhanga, Bihar
+
             </p>
+
 
         </div>
 
 
     </div>
 
+
 </section>
 
 
-<!-- FOOTER -->
+</main>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
 
 <footer>
 
-    <h3>
-        ✂️ Jaykishor Hair Cutting Salon
-    </h3>
 
-    <p>
-        Dhanouli, Baheri, Darbhanga, Bihar
-    </p>
+    © 2027
 
-    <p>
-        📞 9693407897
-    </p>
+    <strong>
+        Jaykishor Hair Cutting Salon
+    </strong>
 
-    <p>
-        Monday - Saturday | 10 AM - 6 PM
-    </p>
+    . All Rights Reserved.
 
-    <p>
-        Sunday Closed
-    </p>
-
-    <p>
-        © 2027 Jaykishor Hair Cutting Salon. All Rights Reserved.
-    </p>
 
 </footer>
 
 
-<script>
 
-/* =========================
-   LIVE INDIAN CLOCK
-========================= */
+<!-- =========================
+     LIVE INDIA CLOCK
+========================= -->
+
+<script>
 
 function updateClock(){
 
     const now = new Date();
 
+
     const options = {
+
         timeZone: "Asia/Kolkata",
+
         hour: "2-digit",
+
         minute: "2-digit",
+
         second: "2-digit",
+
         hour12: true
+
     };
 
-    const time = new Intl.DateTimeFormat(
-        "en-IN",
-        options
-    ).format(now);
+
+    const time =
+
+        new Intl.DateTimeFormat(
+            "en-IN",
+            options
+        ).format(now);
+
 
     document.getElementById("clock").textContent =
+
         "India Time: " + time;
+
 }
+
 
 updateClock();
 
-setInterval(updateClock, 1000);
 
-
-/* =========================
-   DATE MINIMUM
-========================= */
-
-const dateInput =
-    document.getElementById("date");
-
-const today = new Date();
-
-const year =
-    today.getFullYear();
-
-const month =
-    String(today.getMonth() + 1).padStart(2,"0");
-
-const day =
-    String(today.getDate()).padStart(2,"0");
-
-dateInput.min =
-    `${year}-${month}-${day}`;
-
-
-/* =========================
-   TIME SLOT
-========================= */
-
-let selectedTime = "";
-
-const timeButtons =
-    document.querySelectorAll(".time-btn");
-
-timeButtons.forEach(button => {
-
-    button.addEventListener("click", function(){
-
-        timeButtons.forEach(btn => {
-
-            btn.classList.remove("selected");
-
-        });
-
-        this.classList.add("selected");
-
-        selectedTime =
-            this.getAttribute("data-time");
-
-    });
-
-});
-
-
-/* =========================
-   WHATSAPP BOOKING
-========================= */
-
-function bookOnWhatsApp(){
-
-    const service =
-        document.getElementById("service").value;
-
-    const date =
-        document.getElementById("date").value;
-
-    const name =
-        document.getElementById("name").value.trim();
-
-    const mobile =
-        document.getElementById("mobile").value.trim();
-
-
-    if(!service){
-
-        alert("Please select a service.");
-
-        return;
-    }
-
-
-    if(!date){
-
-        alert("Please select a date.");
-
-        return;
-    }
-
-
-    /* CHECK SUNDAY */
-
-    const selectedDate =
-        new Date(date + "T00:00:00");
-
-    const day =
-        selectedDate.getDay();
-
-    if(day === 0){
-
-        alert(
-            "Sunday ko salon closed rahega. Please another date select karein."
-        );
-
-        return;
-    }
-
-
-    if(!selectedTime){
-
-        alert("Please select a time slot.");
-
-        return;
-    }
-
-
-    if(!name){
-
-        alert("Please enter your name.");
-
-        return;
-    }
-
-
-    if(!/^[0-9]{10}$/.test(mobile)){
-
-        alert(
-            "Please enter a valid 10 digit mobile number."
-        );
-
-        return;
-    }
-
-
-    const formattedDate =
-        selectedDate.toLocaleDateString(
-            "en-IN",
-            {
-                day:"2-digit",
-                month:"long",
-                year:"numeric"
-            }
-        );
-
-
-    /* CLEAN WHATSAPP MESSAGE */
-
-    const message =
-`JAYKISHOR HAIR CUTTING SALON
-
-APPOINTMENT BOOKING
-
-Name: ${name}
-Mobile: ${mobile}
-Service: ${service}
-Date: ${formattedDate}
-Time: ${selectedTime}
-
-Dhanouli, Baheri, Darbhanga, Bihar
-
-Please confirm my appointment.`;
-
-
-    const whatsappURL =
-        "https://wa.me/919693407897?text=" +
-        encodeURIComponent(message);
-
-
-    window.open(
-        whatsappURL,
-        "_blank"
-    );
-
-}
+setInterval(updateClock,1000);
 
 </script>
+
 
 </body>
 </html>
