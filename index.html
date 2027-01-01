@@ -9,6 +9,7 @@
 <meta name="description" content="Jaykishor Hair Cutting Salon - Hair Cut, Beard, Shaving, Hair Color, Facial and Hair Spa at Dhanouli, Baheri, Darbhanga.">
 
 <style>
+
 *{
     margin:0;
     padding:0;
@@ -26,6 +27,7 @@ body{
 }
 
 /* TOP BAR */
+
 .topbar{
     background:#211b18;
     color:#fff;
@@ -42,6 +44,7 @@ body{
 }
 
 /* HEADER */
+
 header{
     background:#fff;
     padding:18px 5%;
@@ -76,6 +79,7 @@ nav a:hover{
 }
 
 /* HERO */
+
 .hero{
     min-height:620px;
     display:flex;
@@ -149,6 +153,7 @@ nav a:hover{
 }
 
 /* INFO */
+
 .info{
     display:grid;
     grid-template-columns:repeat(3,1fr);
@@ -177,6 +182,7 @@ nav a:hover{
 }
 
 /* SECTION */
+
 section{
     padding:80px 5%;
 }
@@ -196,6 +202,7 @@ section{
 }
 
 /* SERVICES */
+
 .services{
     max-width:1100px;
     margin:auto;
@@ -231,6 +238,7 @@ section{
 }
 
 /* ABOUT */
+
 .about{
     background:#211b18;
     color:white;
@@ -254,6 +262,7 @@ section{
 }
 
 /* BOOKING */
+
 .booking-section{
     background:#f1ebe4;
 }
@@ -332,6 +341,7 @@ section{
 }
 
 /* CONTACT */
+
 .contact{
     max-width:1000px;
     margin:auto;
@@ -359,6 +369,7 @@ section{
 }
 
 /* FOOTER */
+
 footer{
     background:#211b18;
     color:white;
@@ -372,6 +383,7 @@ footer p{
 }
 
 /* MOBILE */
+
 @media(max-width:768px){
 
     .topbar{
@@ -442,33 +454,54 @@ footer p{
         font-size:30px;
     }
 }
+
 </style>
 </head>
 
 <body>
 
 <!-- TOP BAR -->
+
 <div class="topbar">
-    <div>✂️ Monday - Saturday | 10:00 AM - 6:00 PM</div>
-    <div class="clock" id="clock"><span id="function updateClock() {     const clock = document.getElementById("currentTime");      if (!clock) return;      const now = new Date();      const time = now.toLocaleTimeString("en-IN", {         timeZone: "Asia/Kolkata",         hour: "2-digit",         minute: "2-digit",         second: "2-digit",         hour12: true     });      clock.textContent = time; }  updateClock(); setInterval(updateClock, 1000);"></span></div>
+
+    <div>
+        ✂️ Monday - Saturday | 10:00 AM - 6:00 PM
+    </div>
+
+    <div class="clock" id="clock">
+        India Time: Loading...
+    </div>
+
 </div>
 
+
 <!-- HEADER -->
+
 <header>
+
     <div class="logo">
         ✂️ Jaykishor <span>Salon</span>
     </div>
 
     <nav>
+
         <a href="#home">Home</a>
+
         <a href="#services">Services</a>
+
         <a href="#booking">Booking</a>
+
         <a href="#contact">Contact</a>
+
     </nav>
+
 </header>
 
+
 <!-- HERO -->
+
 <section class="hero" id="home">
+
     <div class="hero-content">
 
         <div class="badge">
@@ -485,6 +518,7 @@ footer p{
         </p>
 
         <div class="buttons">
+
             <a href="#booking" class="btn btn-primary">
                 📅 Book Appointment
             </a>
@@ -492,90 +526,187 @@ footer p{
             <a href="tel:9693407897" class="btn btn-light">
                 📞 Call Now
             </a>
+
         </div>
 
     </div>
+
 </section>
 
+
 <!-- INFO -->
+
 <div class="info">
 
     <div class="info-box">
+
         <h3>🕙 Timing</h3>
+
         <p>10:00 AM - 6:00 PM</p>
+
         <p>Sunday Closed</p>
+
     </div>
 
+
     <div class="info-box">
+
         <h3>📍 Location</h3>
+
         <p>Dhanouli, Baheri</p>
+
         <p>Darbhanga, Bihar</p>
+
     </div>
 
+
     <div class="info-box">
+
         <h3>📞 Contact</h3>
+
         <p>9693407897</p>
+
         <p>Call / WhatsApp</p>
+
     </div>
 
 </div>
 
+
 <!-- SERVICES -->
+
 <section id="services">
 
     <div class="section-title">
+
         <h2>Our Services</h2>
-        <p>Choose your preferred salon service</p>
+
+        <p>
+            Choose your preferred salon service
+        </p>
+
     </div>
+
 
     <div class="services">
 
-        <div class="service">
-            <div class="service-icon">💇</div>
-            <h3>Hair Cut</h3>
-            <p>Stylish & professional haircut</p>
-        </div>
 
         <div class="service">
-            <div class="service-icon">🧔</div>
-            <h3>Beard</h3>
-            <p>Beard trimming & styling</p>
+
+            <div class="service-icon">
+                💇
+            </div>
+
+            <h3>
+                Hair Cut
+            </h3>
+
+            <p>
+                Stylish & professional haircut
+            </p>
+
         </div>
 
-        <div class="service">
-            <div class="service-icon">🪒</div>
-            <h3>Shaving</h3>
-            <p>Clean & comfortable shaving</p>
-        </div>
 
         <div class="service">
-            <div class="service-icon">🎨</div>
-            <h3>Hair Color</h3>
-            <p>Hair coloring & styling</p>
+
+            <div class="service-icon">
+                🧔
+            </div>
+
+            <h3>
+                Beard
+            </h3>
+
+            <p>
+                Beard trimming & styling
+            </p>
+
         </div>
 
-        <div class="service">
-            <div class="service-icon">✨</div>
-            <h3>Facial</h3>
-            <p>Face care & grooming</p>
-        </div>
 
         <div class="service">
-            <div class="service-icon">💆</div>
-            <h3>Hair Spa</h3>
-            <p>Relaxing hair spa treatment</p>
+
+            <div class="service-icon">
+                🪒
+            </div>
+
+            <h3>
+                Shaving
+            </h3>
+
+            <p>
+                Clean & comfortable shaving
+            </p>
+
         </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">
+                🎨
+            </div>
+
+            <h3>
+                Hair Color
+            </h3>
+
+            <p>
+                Hair coloring & styling
+            </p>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">
+                ✨
+            </div>
+
+            <h3>
+                Facial
+            </h3>
+
+            <p>
+                Face care & grooming
+            </p>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-icon">
+                💆
+            </div>
+
+            <h3>
+                Hair Spa
+            </h3>
+
+            <p>
+                Relaxing hair spa treatment
+            </p>
+
+        </div>
+
 
     </div>
 
 </section>
 
+
 <!-- ABOUT -->
+
 <section class="about">
 
     <div class="about-content">
 
-        <h2>Welcome to Jaykishor Salon</h2>
+        <h2>
+            Welcome to Jaykishor Salon
+        </h2>
 
         <p>
             Jaykishor Hair Cutting Salon mein aapko
@@ -589,12 +720,16 @@ footer p{
 
 </section>
 
+
 <!-- BOOKING -->
+
 <section class="booking-section" id="booking">
 
     <div class="section-title">
 
-        <h2>Book Your Appointment</h2>
+        <h2>
+            Book Your Appointment
+        </h2>
 
         <p>
             Date aur time select karke WhatsApp par booking karein
@@ -602,7 +737,9 @@ footer p{
 
     </div>
 
+
     <div class="booking-box">
+
 
         <div class="form-group">
 
@@ -644,6 +781,7 @@ footer p{
 
         </div>
 
+
         <div class="form-group">
 
             <label for="date">
@@ -657,6 +795,7 @@ footer p{
 
         </div>
 
+
         <div class="form-group">
 
             <label>
@@ -665,41 +804,67 @@ footer p{
 
             <div class="time-slots">
 
-                <button type="button" class="time-btn" data-time="10:00 AM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="10:00 AM">
                     10:00 AM
                 </button>
 
-                <button type="button" class="time-btn" data-time="11:00 AM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="11:00 AM">
                     11:00 AM
                 </button>
 
-                <button type="button" class="time-btn" data-time="12:00 PM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="12:00 PM">
                     12:00 PM
                 </button>
 
-                <button type="button" class="time-btn" data-time="1:00 PM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="1:00 PM">
                     1:00 PM
                 </button>
 
-                <button type="button" class="time-btn" data-time="2:00 PM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="2:00 PM">
                     2:00 PM
                 </button>
 
-                <button type="button" class="time-btn" data-time="3:00 PM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="3:00 PM">
                     3:00 PM
                 </button>
 
-                <button type="button" class="time-btn" data-time="4:00 PM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="4:00 PM">
                     4:00 PM
                 </button>
 
-                <button type="button" class="time-btn" data-time="5:00 PM">
+
+                <button type="button"
+                    class="time-btn"
+                    data-time="5:00 PM">
                     5:00 PM
                 </button>
+
 
             </div>
 
         </div>
+
 
         <div class="form-group">
 
@@ -714,6 +879,7 @@ footer p{
             >
 
         </div>
+
 
         <div class="form-group">
 
@@ -730,6 +896,7 @@ footer p{
 
         </div>
 
+
         <button
             class="whatsapp-btn"
             onclick="bookOnWhatsApp()"
@@ -737,32 +904,46 @@ footer p{
             💬 Book Appointment on WhatsApp
         </button>
 
+
         <div class="note">
             WhatsApp open hoga aur booking details automatically message mein aa jayengi.
         </div>
+
 
     </div>
 
 </section>
 
+
 <!-- CONTACT -->
+
 <section id="contact">
 
     <div class="section-title">
 
-        <h2>Contact Us</h2>
+        <h2>
+            Contact Us
+        </h2>
 
-        <p>Visit or contact Jaykishor Hair Cutting Salon</p>
+        <p>
+            Visit or contact Jaykishor Hair Cutting Salon
+        </p>
 
     </div>
 
+
     <div class="contact">
+
 
         <div class="contact-card">
 
-            <div style="font-size:40px;">📞</div>
+            <div style="font-size:40px;">
+                📞
+            </div>
 
-            <h3>Phone</h3>
+            <h3>
+                Phone
+            </h3>
 
             <a href="tel:9693407897">
                 9693407897
@@ -770,11 +951,16 @@ footer p{
 
         </div>
 
+
         <div class="contact-card">
 
-            <div style="font-size:40px;">💬</div>
+            <div style="font-size:40px;">
+                💬
+            </div>
 
-            <h3>WhatsApp</h3>
+            <h3>
+                WhatsApp
+            </h3>
 
             <a
                 href="https://wa.me/919693407897"
@@ -785,11 +971,16 @@ footer p{
 
         </div>
 
+
         <div class="contact-card">
 
-            <div style="font-size:40px;">📍</div>
+            <div style="font-size:40px;">
+                📍
+            </div>
 
-            <h3>Address</h3>
+            <h3>
+                Address
+            </h3>
 
             <p>
                 Dhanouli, Baheri,<br>
@@ -798,14 +989,19 @@ footer p{
 
         </div>
 
+
     </div>
 
 </section>
 
+
 <!-- FOOTER -->
+
 <footer>
 
-    <h3>✂️ Jaykishor Hair Cutting Salon</h3>
+    <h3>
+        ✂️ Jaykishor Hair Cutting Salon
+    </h3>
 
     <p>
         Dhanouli, Baheri, Darbhanga, Bihar
@@ -833,7 +1029,7 @@ footer p{
 <script>
 
 /* =========================
-   REAL TIME CLOCK
+   LIVE INDIAN CLOCK
 ========================= */
 
 function updateClock(){
@@ -859,26 +1055,26 @@ function updateClock(){
 
 updateClock();
 
-setInterval(updateClock,1000);
+setInterval(updateClock, 1000);
 
 
 /* =========================
    DATE MINIMUM
 ========================= */
 
-const dateInput = document.getElementById("date");
+const dateInput =
+    document.getElementById("date");
 
 const today = new Date();
 
-const year = today.getFullYear();
+const year =
+    today.getFullYear();
 
-const month = String(
-    today.getMonth()+1
-).padStart(2,"0");
+const month =
+    String(today.getMonth() + 1).padStart(2,"0");
 
-const day = String(
-    today.getDate()
-).padStart(2,"0");
+const day =
+    String(today.getDate()).padStart(2,"0");
 
 dateInput.min =
     `${year}-${month}-${day}`;
@@ -898,7 +1094,9 @@ timeButtons.forEach(button => {
     button.addEventListener("click", function(){
 
         timeButtons.forEach(btn => {
+
             btn.classList.remove("selected");
+
         });
 
         this.classList.add("selected");
@@ -946,7 +1144,7 @@ function bookOnWhatsApp(){
     }
 
 
-    /* Check Sunday */
+    /* CHECK SUNDAY */
 
     const selectedDate =
         new Date(date + "T00:00:00");
@@ -1001,19 +1199,20 @@ function bookOnWhatsApp(){
         );
 
 
-    const message = `JAYKISHOR HAIR CUTTING SALON  APPOINTMENT BOOKING  Name: ${name} Mobile: ${mobile} Service: ${service} Date: ${formattedDate} Time: ${selectedTime}  Dhanouli, Baheri, Darbhanga, Bihar  Please confirm my appointment.`; = `JAYKISHOR HAIR CUTTING SALON  APPOINTMENT BOOKING  Name: ${name} Mobile: ${mobile} Service: ${service} Date: ${formattedDate} Time: ${selectedTime}  Dhanouli, Baheri, Darbhanga, Bihar  Please confirm my appointment.`; =
+    /* CLEAN WHATSAPP MESSAGE */
 
-`✂️ *Jaykishor Hair Cutting Salon*
+    const message =
+`JAYKISHOR HAIR CUTTING SALON
 
-📅 *Appointment Booking*
+APPOINTMENT BOOKING
 
-👤 Name: ${name}
-📱 Mobile: ${mobile}
-💇 Service: ${service}
-📆 Date: ${formattedDate}
-⏰ Time: ${selectedTime}
+Name: ${name}
+Mobile: ${mobile}
+Service: ${service}
+Date: ${formattedDate}
+Time: ${selectedTime}
 
-📍 Dhanouli, Baheri, Darbhanga, Bihar
+Dhanouli, Baheri, Darbhanga, Bihar
 
 Please confirm my appointment.`;
 
